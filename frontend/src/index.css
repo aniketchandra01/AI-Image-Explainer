@@ -1,0 +1,48 @@
+:root {
+  --bg: #ece8db;
+  --panel: #fbfaf5;
+  --ink: #1b1b18;
+  --muted: #6b6558;
+  --line: #d8d2c0;
+  --accent: #3e7c6e;
+  --accent-dark: #2b584f;
+  --accent-soft: #dce8e4;
+  --rust: #b5532c;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+body {
+  background-image: radial-gradient(circle at 1px 1px, rgba(27, 27, 24, 0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
